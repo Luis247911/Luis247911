@@ -12,7 +12,7 @@
 
 <a href="https://relationflow.io/"><picture><source media="(max-width: 700px)" srcset="assets/neu/profil-relationflow-schmal.png"><img src="assets/neu/profil-relationflow-breit.png" width="100%" alt="Unsere eigene Software: RelationFlow, die KI-Plattform für Teams. GPT, Claude, Gemini und eigene KI-Agenten in einem Workspace, DSGVO-konform mit EU-Hosting. Plattform ansehen."></picture></a>
 
-<picture><source media="(max-width: 700px)" srcset="assets/neu/profil-perspektive-schmal.png"><img src="assets/neu/profil-perspektive-breit.png" width="100%" alt="Deine Entwicklung: vom ersten Kunden zum Großprojekt, 2.000 Euro im Jahr für Hardware und Weiterbildung. Wohin Everlast will: eigene Software wie RelationFlow und Voicely und eigene Robotik-Prototypen in München."></picture>
+<picture><source media="(max-width: 700px)" srcset="assets/neu/profil-perspektive-schmal.png"><img src="assets/neu/profil-perspektive-breit.png" width="100%" alt="Deine Entwicklung: eigene Kundenprojekte End-to-End, 2.000 Euro im Jahr für Hardware und Weiterbildung. Wohin Everlast will: eigene Software wie RelationFlow und Voicely und humanoide Robotik in München."></picture>
 
 <p>
 <picture><source media="(max-width: 700px)" srcset="assets/neu/profil-stellen-schmal.png"><img src="assets/neu/profil-stellen-breit.png" width="100%" alt="Weitere Tech-Stellen, Stand November 2026"></picture>
