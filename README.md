@@ -4,6 +4,7 @@
 
 <img src="assets/03-auszeichnungen.png" width="100%" alt="Als Arbeitgeber ausgezeichnet: kununu Top Company 2023 bis 2026, FOCUS Top Arbeitgeber Mittelstand 2025, FOCUS Wachstumschampion 2027. Zertifiziert: ISO 9001, AZAV, GDD, BvD, Erfolgsfaktor Familie. Kunden: Telekom, MediaMarkt, Boehringer Ingelheim, Garmin, HDI.">
 
+<p>
 <img src="assets/04-stellen-titel.png" width="100%" alt="Dafür stellen wir ein, Stand November 2026">
 <a href="https://everlastconsulting.jobs.personio.de/job/1570267?_pc=3425495"><img src="assets/04-stelle-ai-engineer.png" width="100%" alt="AI Engineer, Remote"></a>
 <a href="https://everlastconsulting.jobs.personio.de/job/1589252?_pc=3425495"><img src="assets/04-stelle-softwareentwickler.png" width="100%" alt="Softwareentwickler, Remote"></a>
@@ -14,6 +15,7 @@
 <a href="https://everlastconsulting.jobs.personio.de/job/2851202?_pc=3425495"><img src="assets/04-stelle-pre-sales-agent.png" width="100%" alt="Pre-Sales Agent, Neu-Ulm und München"></a>
 <a href="https://everlastconsulting.jobs.personio.de/job/2292736?_pc=3425495"><img src="assets/04-stelle-active-sourcer.png" width="100%" alt="Active Sourcer, Remote"></a>
 <a href="https://everlastconsulting.jobs.personio.de/job/1416740?_pc=3425495"><img src="assets/04-stelle-operator.png" width="100%" alt="Operator, Ulm: über die Initiativbewerbung"></a>
+</p>
 
 <a href="https://www.linkedin.com/in/luishornburg"><img src="assets/05-kontakt.png" width="100%" alt="Klingt nach dir? Schreib mir. Du bekommst auf jede Nachricht eine Antwort."></a>
 
