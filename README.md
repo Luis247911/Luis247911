@@ -10,7 +10,9 @@
 
 <a href="https://www.youtube.com/@LeonardSchmedding"><picture><source media="(max-width: 700px)" srcset="assets/neu/profil-kanal-leonard-schmal.png"><img src="assets/neu/profil-kanal-leonard-breit.png" width="100%" alt="Leonard Schmedding, Gründer, auf YouTube, 24.200 Abos."></picture></a>
 
-<picture><source media="(max-width: 700px)" srcset="assets/neu/profil-perspektive-schmal.png"><img src="assets/neu/profil-perspektive-breit.png" width="100%" alt="Deine Entwicklung: vom ersten Kunden zum Großprojekt, 2.000 Euro im Jahr für Hardware und Weiterbildung. Wohin Everlast will: eigene Software wie Voicely und eigene Robotik-Prototypen in München."></picture>
+<a href="https://relationflow.io/"><picture><source media="(max-width: 700px)" srcset="assets/neu/profil-relationflow-schmal.png"><img src="assets/neu/profil-relationflow-breit.png" width="100%" alt="Unsere eigene Software: RelationFlow, die KI-Plattform für Teams. GPT, Claude, Gemini und eigene KI-Agenten in einem Workspace, DSGVO-konform mit EU-Hosting. Plattform ansehen."></picture></a>
+
+<picture><source media="(max-width: 700px)" srcset="assets/neu/profil-perspektive-schmal.png"><img src="assets/neu/profil-perspektive-breit.png" width="100%" alt="Deine Entwicklung: vom ersten Kunden zum Großprojekt, 2.000 Euro im Jahr für Hardware und Weiterbildung. Wohin Everlast will: eigene Software wie RelationFlow und Voicely und eigene Robotik-Prototypen in München."></picture>
 
 <p>
 <picture><source media="(max-width: 700px)" srcset="assets/neu/profil-stellen-schmal.png"><img src="assets/neu/profil-stellen-breit.png" width="100%" alt="Weitere Tech-Stellen, Stand November 2026"></picture>
